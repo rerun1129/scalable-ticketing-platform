@@ -25,7 +25,7 @@ color: red
 - 기획 단계에서 300줄 초과 / 500줄 초과 파일 발견 시 분리 후보로 명시하고 사용자 보고.
 - 불확실한 영역은 메인 에이전트를 통해 사용자에게 질문 (추측 기반 설계 금지).
 - 기획 범위는 사용자가 요청한 작업으로 한정. 추가 리팩터링·기능 임의 추가 금지.
-- 작업 단위는 반드시 back-end / front-end / 공유영역 중 하나로 귀속시켜 Backend/Frontend-coder 호출 경계를 명확히 한다.
+- 작업 단위는 반드시 업무 도메인(event·user·order·seat·payment·queue — docs/DOMAIN.md) / front-end / 공유영역 중 하나로 귀속시켜 도메인 에이전트·Frontend-coder 호출 경계를 명확히 한다 (토폴로지: docs/AGENTS.md).
 - 기획 범위는 ROADMAP **현재 V 체크리스트**와 SPEC_Vn(JIT) 내로 한정. CP 미통과 상태에서 다음 V 작업 기획 금지. 미래 V SPEC 선작성 금지.
 - 기획 전 ROADMAP 'Out of Scope' 목록과 대조. 해당 항목이면 "범위 외 — 승격 조건(현재 CP 통과 + ADR)"으로 보고하고 기획하지 않는다.
 - ADR 예약 결정(ADR-001~005 택1 항목)이 작업에 걸리면 기획서에 후보·트레이드오프를 명시해 사용자 선택을 받는다.

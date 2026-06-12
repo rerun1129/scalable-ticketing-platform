@@ -38,7 +38,7 @@ services:
     image: mysql:8.4
     container_name: flash-order-mysql
     ports:
-      - "3306:3306"
+      - "3307:3306"  # 호스트 3306은 로컬 mysqld 서비스 점유 — flash-order는 3307 사용
     environment:
       MYSQL_ROOT_PASSWORD: root
       MYSQL_DATABASE: flash_order

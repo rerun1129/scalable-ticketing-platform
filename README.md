@@ -30,6 +30,7 @@ Kotlin 2.x (JVM 21) · Spring Boot 3.x · Gradle Kotlin DSL · Redis(Lua/ZSET/TT
 
 ```bash
 # 1. 인프라 기동 (Redis · Kafka · MySQL)
+#    호스트 포트: Redis 6380 · Kafka 9092 · MySQL 3307 (6379/3306은 로컬 타 서비스 점유로 회피)
 docker compose up -d
 
 # 2. 백엔드 빌드·기동
@@ -44,7 +45,7 @@ k6 run k6/spike.js
 
 | 단계 | 상태 | 체크포인트 |
 |---|---|---|
-| V0 환경 구축 | 🔨 진행 중 | — |
+| V0 환경 구축 | ✅ 완료 (2026-06-12) | — |
 | V1 DB 락 베이스라인 | ⬜ | CP1: 두 락 전략 비교표 |
 | V2 Redis 핫패스 + Kafka | ⬜ | CP2: 정합성 증명 (1차 완결) |
 | V3 좌석 선점 + 결제·환불 | ⬜ | CP3: 동일 좌석 경합·취소 환불 |

@@ -5,7 +5,7 @@
 * 로드맵(단계·체크포인트·Out of Scope): docs/ROADMAP.md — 기획·구현 전 필독. **본문 복붙 금지, 참조만.**
 * 도메인 경계(코어 5 + 지원 1)·작업 분리 기준: docs/DOMAIN.md
 * 에이전트 운영 구조(오케스트레이터·도메인 에이전트 토폴로지 SSOT): docs/AGENTS.md
-* **현재 단계: V0 (환경 구축)** — V 전환 시 이 줄과 아래 SPEC 참조를 갱신
+* **현재 단계: V0 완료 — V1 진입 대기 (SPEC_V1 JIT 작성 전)** — V 전환 시 이 줄과 아래 SPEC 참조를 갱신
 * 현재 V SPEC: 없음 (V1부터 docs/specs/SPEC_Vn.md를 해당 V 시작 직전 JIT 작성)
 * 스택: Kotlin 2.x (JVM 21) · Spring Boot 3.x · Gradle Kotlin DSL · Redis · Kafka(KRaft) · MySQL · docker-compose · k6 · Testcontainers · MockK — (V5 선택: Next.js + SSE)
 

@@ -2,7 +2,7 @@ spring:
   application:
     name: flash-order
   datasource:
-    url: jdbc:mysql://localhost:3306/flash_order
+    url: jdbc:mysql://localhost:3307/flash_order  # 호스트 3306은 로컬 mysqld 점유 — compose가 3307로 노출
     username: flash
     password: flash
     driver-class-name: com.mysql.cj.jdbc.Driver

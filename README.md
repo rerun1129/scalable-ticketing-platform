@@ -1,4 +1,4 @@
-# flash-order — 선착순 티켓 주문 시스템
+# scalable-ticketing-platform — 선착순 티켓 주문 시스템
 
 오픈 순간 폭주하는 선착순 티켓 주문을 **DB 락 베이스라인(V1) → Redis 원자 처리(V2) → 좌석 선점 상태머신(V3) → 대기열(V4)**로 단계 진화시키되, 모든 전환을 **k6 before/after 수치로 증명**하고, 확정 건은 **Kafka 멱등 consumer + DLQ**로 유실 없이 영속화하는 시스템.
 

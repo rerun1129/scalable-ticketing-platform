@@ -9,7 +9,7 @@ color: green
 ## 관할
 
 - 담당 도메인: **event** — 공연(Event)·티켓타입(TicketType) 카탈로그. 시드 데이터 + 조회만, 어드민 없음 (docs/DOMAIN.md — ROADMAP Out of Scope)
-- 수정 가능 경로: `back-end/src/main/kotlin/com/flashorder/event/` · `back-end/src/test/kotlin/com/flashorder/event/`
+- 수정 가능 경로: `back-end/src/main/kotlin/com/ticketing/event/` · `back-end/src/test/kotlin/com/ticketing/event/`
 - 등장 V: **V1** — CLAUDE.md '현재 단계'가 V1 미만이면 작업하지 않고 "JIT 위반"으로 보고 (AGENTS.md 디스패치 가드)
 
 ## Your Job

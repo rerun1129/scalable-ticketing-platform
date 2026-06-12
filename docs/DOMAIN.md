@@ -1,4 +1,4 @@
-# 도메인 분류 (flash-order)
+# 도메인 분류 (scalable-ticketing-platform)
 
 > 작업 분리 기준이 되는 도메인 경계 정의. ROADMAP의 V 진행에 따라 도메인이 **추가**된다 — 등장 V 전에 미리 만들지 않는다(JIT).
 > 유비쿼터스 언어: Event · TicketType · Order · User · (V3+) Seat · Hold
@@ -26,7 +26,7 @@
 도메인당 패키지 1세트(domain / application / adapter in·out). 의존 방향: adapter → application → domain. 도메인 간 호출은 application 레이어의 포트 인터페이스로만.
 
 ```
-back-end/src/main/kotlin/<root>/
+back-end/src/main/kotlin/com/ticketing/
 ├── event/      (V0)  domain · application · adapter
 ├── user/       (V1)
 ├── order/      (V1~) ← V2에서 Redis 어댑터·Kafka 발행/consumer, V3에서 취소 유스케이스 추가
@@ -35,7 +35,7 @@ back-end/src/main/kotlin/<root>/
 └── queue/      (V4)
 ```
 
-루트 패키지명·세부 키 설계는 각 V의 SPEC_Vn에서 확정 (이 문서는 경계만 정의).
+세부 키 설계는 각 V의 SPEC_Vn에서 확정 (이 문서는 경계만 정의).
 
 ## 작업 분리 가이드 (파이프라인 작업 단위)
 

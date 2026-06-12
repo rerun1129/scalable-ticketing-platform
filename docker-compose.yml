@@ -1,9 +1,9 @@
 services:
   redis:
     image: redis:7-alpine
-    container_name: flash-order-redis
+    container_name: ticketing-redis
     ports:
-      - "6380:6379"  # 호스트 6379는 타 프로젝트 점유 — flash-order는 6380 사용
+      - "6380:6379"  # 호스트 6379는 타 프로젝트 점유 — 본 프로젝트는 6380 사용
     healthcheck:
       test: ["CMD", "redis-cli", "ping"]
       interval: 5s
@@ -12,7 +12,7 @@ services:
 
   kafka:
     image: apache/kafka:3.8.0
-    container_name: flash-order-kafka
+    container_name: ticketing-kafka
     ports:
       - "9092:9092"
     environment:
@@ -36,14 +36,14 @@ services:
 
   mysql:
     image: mysql:8.4
-    container_name: flash-order-mysql
+    container_name: ticketing-mysql
     ports:
-      - "3307:3306"  # 호스트 3306은 로컬 mysqld 서비스 점유 — flash-order는 3307 사용
+      - "3307:3306"  # 호스트 3306은 로컬 mysqld 서비스 점유 — 본 프로젝트는 3307 사용
     environment:
       MYSQL_ROOT_PASSWORD: root
-      MYSQL_DATABASE: flash_order
-      MYSQL_USER: flash
-      MYSQL_PASSWORD: flash
+      MYSQL_DATABASE: ticketing
+      MYSQL_USER: ticketing
+      MYSQL_PASSWORD: ticketing
     volumes:
       - mysql-data:/var/lib/mysql
     healthcheck:

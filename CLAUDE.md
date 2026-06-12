@@ -1,6 +1,6 @@
 ## 프로젝트
 
-선착순 티켓 주문 시스템 `flash-order` — DB 락 베이스라인(V1) → Redis 원자 처리(V2) → 좌석 선점(V3) → 대기열(V4)로 단계 진화. 모든 전환은 k6 before/after 수치로 증명.
+선착순 티켓 주문 시스템 `scalable-ticketing-platform`(약칭 `ticketing` — 패키지·DB·컨테이너 식별자) — DB 락 베이스라인(V1) → Redis 원자 처리(V2) → 좌석 선점(V3) → 대기열(V4)로 단계 진화. 모든 전환은 k6 before/after 수치로 증명.
 
 * 로드맵(단계·체크포인트·Out of Scope): docs/ROADMAP.md — 기획·구현 전 필독. **본문 복붙 금지, 참조만.**
 * 도메인 경계(코어 5 + 지원 1)·작업 분리 기준: docs/DOMAIN.md

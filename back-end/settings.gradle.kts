@@ -1,1 +1,1 @@
-rootProject.name = "flash-order"
+rootProject.name = "scalable-ticketing-platform"

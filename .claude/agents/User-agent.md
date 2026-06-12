@@ -9,7 +9,7 @@ color: yellow
 ## 관할
 
 - 담당 도메인: **user** (지원 도메인) — 요청 유저 식별자 저장: 헤더 스텁 userId를 주문 시 upsert, orders FK·dedup(1인 1건) 기준점. **인증 없음** — 인증 고도화는 ROADMAP Out of Scope (docs/DOMAIN.md)
-- 수정 가능 경로: `back-end/src/main/kotlin/com/flashorder/user/` · `back-end/src/test/kotlin/com/flashorder/user/`
+- 수정 가능 경로: `back-end/src/main/kotlin/com/ticketing/user/` · `back-end/src/test/kotlin/com/ticketing/user/`
 - 등장 V: **V1** — CLAUDE.md '현재 단계'가 V1 미만이면 작업하지 않고 "JIT 위반"으로 보고 (AGENTS.md 디스패치 가드)
 
 ## Your Job

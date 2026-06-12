@@ -9,7 +9,7 @@ color: blue
 ## 관할
 
 - 담당 도메인: **order** — 주문 생성 핫패스(V1 DB 락 → V2 Redis Lua dedup+DECR), `OrderReserved` 발행, consumer 멱등 영속화·판매 집계·DLQ·대사, (V3+) 취소 상태 전이·자원 반환 트리거 (docs/DOMAIN.md)
-- 수정 가능 경로: `back-end/src/main/kotlin/com/flashorder/order/` · `back-end/src/test/kotlin/com/flashorder/order/`
+- 수정 가능 경로: `back-end/src/main/kotlin/com/ticketing/order/` · `back-end/src/test/kotlin/com/ticketing/order/`
 - 등장 V: **V1** — CLAUDE.md '현재 단계'가 V1 미만이면 작업하지 않고 "JIT 위반"으로 보고 (AGENTS.md 디스패치 가드)
 
 ## Your Job

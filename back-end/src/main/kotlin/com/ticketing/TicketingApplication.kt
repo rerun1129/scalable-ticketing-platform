@@ -1,11 +1,11 @@
-package com.flashorder
+package com.ticketing
 
 import org.springframework.boot.autoconfigure.SpringBootApplication
 import org.springframework.boot.runApplication
 
 @SpringBootApplication
-class FlashOrderApplication
+class TicketingApplication
 
 fun main(args: Array<String>) {
-    runApplication<FlashOrderApplication>(*args)
+    runApplication<TicketingApplication>(*args)
 }

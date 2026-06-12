@@ -12,8 +12,8 @@ color: blue
 2. 헥사고널 아키텍처(Ports & Adapters)로 구현:
    - 단, 인프라·스크립트·마이그레이션·설정 파일 등 비도메인 파일은 헥사고널 적용 대상 외.
    - 백엔드 패키지 구조:
-     - `domain/` — Entity, Value Object, Domain Service, Port 인터페이스 (인바운드·아웃바운드)
-     - `application/` — Use Case (인바운드 포트 구현), Application Service
+     - `domain/` — Entity, Value Object, Domain Service (port 디렉토리 없음)
+     - `application/` — Use Case, Application Service, Port 인터페이스(`application/{도메인}/port/in|out/` — rules ARCH1·docs/AGENTS.md 포트 소유권 규칙과 동일)
      - `adapter/in/` — 인바운드 어댑터: REST Controller, Message Consumer 등
      - `adapter/out/` — 아웃바운드 어댑터: JPA Repository, 외부 API 클라이언트 등
      - 의존성 방향: adapter → application → domain (domain은 아무것도 의존하지 않음)

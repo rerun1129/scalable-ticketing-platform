@@ -21,8 +21,7 @@
       "Bash(cd * && npm --prefix front-end run build *)",
       "Bash(cd * && npm --prefix front-end run test *)",
       "Bash(cd * && npm --prefix front-end test *)",
-      "Bash(cd * && npx --prefix front-end tsc --noEmit *)",
-      "Bash(cd * && back-end/java-spring/gradlew.bat *)"
+      "Bash(cd * && npx --prefix front-end tsc --noEmit *)"
     ]
   },
   "hooks": {

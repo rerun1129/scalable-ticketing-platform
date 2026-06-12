@@ -1,0 +1,47 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cat .claude/.task_queue)",
+      "Bash(echo backend > .claude/.coder_scope)",
+      "Bash(echo frontend > .claude/.coder_scope)",
+      "Bash(rm -f .claude/.coder_scope)",
+      "Bash(npm --prefix front-end run lint)",
+      "Bash(npm --prefix front-end run build)",
+      "Bash(npm --prefix front-end run test)",
+      "Bash(npm --prefix front-end test *)",
+      "Bash(npx --prefix front-end tsc --noEmit)",
+      "Bash(back-end/gradlew.bat -p back-end test)",
+      "Bash(back-end/gradlew.bat -p back-end build)",
+      "Bash(cd * && npm --prefix front-end run lint *)",
+      "Bash(cd * && npm --prefix front-end run build *)",
+      "Bash(cd * && npm --prefix front-end run test *)",
+      "Bash(cd * && npm --prefix front-end test *)",
+      "Bash(cd * && npx --prefix front-end tsc --noEmit *)",
+      "Bash(cd * && back-end/java-spring/gradlew.bat *)"
+    ]
+  },
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Edit|Write",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash 'C:/vive-coding/scalable-ticketing-platform/.claude/hooks/restrict_coder_path.sh'",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  },
+  "statusLine": {
+    "type": "command",
+    "command": "bash 'C:/vive-coding/scalable-ticketing-platform/.claude/statusline-command.sh'"
+  },
+  "enabledPlugins": {
+    "discord@claude-plugins-official": true
+  },
+  "env": {
+    "DISCORD_STATE_DIR": "C:\\vive-coding\\scalable-ticketing-platform\\.claude\\channels\\discord"
+  }
+}

@@ -1,0 +1,9 @@
+# Claude Code 로컬 설정·센티넬 (시크릿/머신 종속 — 커밋 금지)
+.claude/settings.local.json
+.claude/.coder_scope
+
+# 빌드 산출물 (V0 이후 생성)
+back-end/build/
+back-end/.gradle/
+front-end/node_modules/
+front-end/.next/

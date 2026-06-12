@@ -21,8 +21,8 @@
 
 ### 인프라·부하
 
-* docker compose up -d / docker compose down  (Redis·Kafka(KRaft)·MySQL)
-* k6 run k6/<시나리오>.js
+* docker compose up -d / docker compose down  (Redis·Kafka(KRaft)·MySQL — k6는 profile이라 미기동)
+* docker compose run --rm k6 run /scripts/<시나리오>.js  (k6는 도커 이미지 실행, 스모크: -e SMOKE=1)
 
 ### 프론트엔드 (V5 선택 단계 — front-end/ 생성 후에만 유효, 그 전 실행 금지)
 

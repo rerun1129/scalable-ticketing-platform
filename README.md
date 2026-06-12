@@ -37,8 +37,9 @@ docker compose up -d
 back-end/gradlew.bat -p back-end build
 back-end/gradlew.bat -p back-end bootRun
 
-# 3. 부하 시나리오 (k6 설치 필요 — V1 측정부터 사용)
-k6 run k6/spike.js
+# 3. 부하 시나리오 (k6는 도커 이미지로 실행 — 별도 설치 불필요, V1 측정부터 사용)
+docker compose run --rm k6 run /scripts/spike.js
+#    스모크(1 VU·5초): docker compose run --rm k6 run -e SMOKE=1 /scripts/spike.js
 ```
 
 ## 진행 상태

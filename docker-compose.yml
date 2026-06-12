@@ -35,7 +35,7 @@ services:
       retries: 12
 
   mysql:
-    image: mysql:8.4
+    image: mysql:8.4.7
     container_name: ticketing-mysql
     ports:
       - "3307:3306"  # 호스트 3306은 로컬 mysqld 서비스 점유 — 본 프로젝트는 3307 사용
@@ -51,6 +51,15 @@ services:
       interval: 5s
       timeout: 5s
       retries: 20
+
+  k6:
+    image: grafana/k6
+    container_name: ticketing-k6
+    profiles: ["load"]  # 평상시 up -d 대상 아님 — docker compose run --rm k6 ... 로 실행
+    volumes:
+      - ./k6:/scripts
+    environment:
+      BASE_URL: http://host.docker.internal:8080  # 컨테이너 → 호스트 앱(bootRun) 접근
 
 volumes:
   mysql-data:

@@ -13,7 +13,7 @@ spring:
   data:
     redis:
       host: localhost
-      port: 6379
+      port: 6380  # docker-compose: 호스트 6380 → 컨테이너 6379 (6379는 타 프로젝트 점유)
   kafka:
     bootstrap-servers: localhost:9092
 

@@ -1,8 +1,8 @@
 # 프론트엔드 코딩 규칙 (Next.js / React / TypeScript)
 
 > **이 파일은 프론트엔드(Next.js · React · TypeScript) 도메인 코드 작업 규칙입니다.**
-> 공용 섹션(A1~A6, ARCH1~5, CONV1~2, C1~4, C7~8)은 `backend_coding_rules.md`와 동일하게 복제됩니다.
-> **공용 섹션 변경 시 두 파일을 반드시 동시에 수정하세요.**
+> 공용 섹션(A1~A6, ARCH1~5, CONV1~2, C1~4, C7~8)은 `backend_coding_rules.md`와 규칙 번호·취지를 동기합니다(문구·예시는 스택별 각색).
+> **공용 섹션의 취지 변경 시 두 파일을 반드시 동시에 수정하세요.**
 
 
 # AI 코드 안티패턴

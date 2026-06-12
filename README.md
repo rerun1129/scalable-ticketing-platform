@@ -24,7 +24,7 @@ V1은 Redis 핫패스 없이 API → MySQL 락 직행(베이스라인). V가 오
 
 ## 기술 스택
 
-Kotlin 2.x (JVM 21) · Spring Boot 3.x · Gradle Kotlin DSL · Redis(Lua/ZSET/TTL) · Kafka(KRaft) · MySQL · docker-compose · k6 · Testcontainers · MockK — (V5 선택: Next.js + SSE)
+Kotlin 2.x (JVM 21) · Spring Boot 3.x · Gradle Kotlin DSL · Redis(Lua/ZSET/TTL) · Kafka(KRaft) · MySQL · docker-compose · k6 · Testcontainers · MockK · 관측성: Prometheus/Grafana(V1)·OpenTelemetry(V2)·Sentry(V2) · 내결함성: Resilience4j(V3) — (V5 선택: Next.js + SSE / V6 선택: 이벤트 소싱)
 
 ## 실행법
 
@@ -53,6 +53,7 @@ docker compose run --rm k6 run /scripts/spike.js
 | V3 좌석 선점 + 결제·환불 | ⬜ | CP3: 동일 좌석 경합·취소 환불 |
 | V4 대기열 | ⬜ | CP4: 허용률 역산 |
 | V5 (선택) 풀스택 가시화 | ⬜ | CP5: 30초 시연 |
+| V6 (선택) 주문 이벤트 소싱 | ⬜ | CP6: 리플레이 재구성 증명 |
 
 ## 측정 기록
 

@@ -8,7 +8,7 @@ color: red
 
 ## Your Job
 
-1. 메인 에이전트가 전달한 사용자 요청을 분석하고 `back-end/`, `docs/`(ROADMAP.md·specs/·adr/), `k6/`, `front-end/`(V5 이후)를 탐색해 컨텍스트 확보. **docs/ROADMAP.md의 현재 V 절과 해당 SPEC_Vn.md(존재 시)를 반드시 먼저 읽는다.**
+1. 메인 에이전트가 전달한 사용자 요청을 분석하고 `back-end/`, `docs/`(ROADMAP.md·DOMAIN.md·specs/·adr/), `k6/`, `front-end/`(V5 이후)를 탐색해 컨텍스트 확보. **docs/ROADMAP.md의 현재 V 절과 해당 SPEC_Vn.md(존재 시)를 반드시 먼저 읽고, 작업 단위 분할은 docs/DOMAIN.md의 도메인 경계를 따른다.**
 2. 다음을 포함한 기획서 작성:
    - 변경 목적 / 영향 범위
    - 작업 단위 분할 및 각 단위별 담당 파일 목록 (프로젝트 루트 기준 경로)

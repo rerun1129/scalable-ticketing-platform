@@ -3,6 +3,7 @@
 선착순 티켓 주문 시스템 `flash-order` — DB 락 베이스라인(V1) → Redis 원자 처리(V2) → 좌석 선점(V3) → 대기열(V4)로 단계 진화. 모든 전환은 k6 before/after 수치로 증명.
 
 * 로드맵(단계·체크포인트·Out of Scope): docs/ROADMAP.md — 기획·구현 전 필독. **본문 복붙 금지, 참조만.**
+* 도메인 경계(코어 5 + 지원 1)·작업 분리 기준: docs/DOMAIN.md
 * **현재 단계: V0 (환경 구축)** — V 전환 시 이 줄과 아래 SPEC 참조를 갱신
 * 현재 V SPEC: 없음 (V1부터 docs/specs/SPEC_Vn.md를 해당 V 시작 직전 JIT 작성)
 * 스택: Kotlin 2.x (JVM 21) · Spring Boot 3.x · Gradle Kotlin DSL · Redis · Kafka(KRaft) · MySQL · docker-compose · k6 · Testcontainers · MockK — (V5 선택: Next.js + SSE)
@@ -51,4 +52,4 @@
 
 ## 디렉토리 구조
 
-'back-end/' Kotlin/Spring Boot 백엔드(헥사고널) 'front-end/' Next.js 프론트엔드(V5에서 생성) 'docs/' ROADMAP.md·specs/(SPEC_Vn)·adr/(ADR-00n) 'k6/' 부하 시나리오(공유영역) 'rules/' 코딩 규칙 루트 docker-compose.yml(Redis·Kafka·MySQL, 공유영역)
+'back-end/' Kotlin/Spring Boot 백엔드(헥사고널) 'front-end/' Next.js 프론트엔드(V5에서 생성) 'docs/' ROADMAP.md·DOMAIN.md·specs/(SPEC_Vn)·adr/(ADR-00n) 'k6/' 부하 시나리오(공유영역) 'rules/' 코딩 규칙 루트 docker-compose.yml(Redis·Kafka·MySQL, 공유영역)
